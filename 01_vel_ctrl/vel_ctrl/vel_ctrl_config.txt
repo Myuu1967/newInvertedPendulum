@@ -1,0 +1,21 @@
+# vel_ctrl 制御パラメータ
+# vel_ctrl.py 起動時に自動でPicoへ送信されます
+# 変更後は vel_ctrl.py を再起動してください
+kp=0.8000
+ki=1.4400
+vlimit=3.0000
+omega_ref=-5.0000
+off_ccw=15.000
+off_cw=10.0000
+profile=3.0000
+prof_amp=10.0000
+obs_p=50.0000
+fb=2.0000
+sf_v=0.2000
+sf_n=7.0000
+aw=1.0000
+aw_kt=1.0000
+kf_qc=1.0000
+kf3_qc=1.0000
+kf3_qd=0.1000
+stall_d=1.5000

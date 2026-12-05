@@ -1,0 +1,10 @@
+build/
+*.uf2
+*.elf
+*.bin
+*.map
+__pycache__/
+*.pyc
+data/*
+!01_vel_ctrl/wheel_ident/data/
+wifi_secret.h
