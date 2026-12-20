@@ -1,13 +1,13 @@
 # newInvertedPendulum
 
-2 輪の倒立振子ロボット（Raspberry Pi Pico / Pico W）のプログラムです。ブログ記事 4 回の単元ごとにディレクトリを分けています。
+2 輪の倒立振子ロボット（Raspberry Pi Pico / Pico W）のプログラムです。[ブログ記事](https://tanuki-bayashin.hatenablog.com/) 4 回の単元ごとにディレクトリを分けています。
 
 | ディレクトリ | 記事 | 内容 |
 |---|---|---|
-| [01_vel_ctrl](01_vel_ctrl) | ① 車輪の速度制御 | 車輪 1 つの速度の PI 制御、モーターの同定、オブザーバ・カルマンフィルタによる速度の推定 |
-| [02_gimbal](02_gimbal) | ② 車輪の位置制御 | 機体を手で傾けても車輪が向きを保つ位置制御（積分型サーボ、摩擦の補償） |
-| [03_pend_kf](03_pend_kf) | ③ 倒立振子とカルマンフィルタ | 倒立の制御（LQR）と、状態全体のカルマンフィルタ |
-| [04_final](04_final) | ④ 倒立振子を最後まで | 最終の機体（Pico W・無線、積分型サーボ系、電池を上へ移した機体の設計値） |
+| [01_vel_ctrl](01_vel_ctrl) | [① 車輪の速度制御](https://tanuki-bayashin.hatenablog.com/entry/2026/12/05/215246) | 車輪 1 つの速度の PI 制御、モーターの同定、オブザーバ・カルマンフィルタによる速度の推定 |
+| [02_gimbal](02_gimbal) | [② 車輪の位置制御](https://tanuki-bayashin.hatenablog.com/entry/2026/12/09/192612) | 機体を手で傾けても車輪が向きを保つ位置制御（積分型サーボ、摩擦の補償） |
+| [03_pend_kf](03_pend_kf) | [③ 倒立振子とカルマンフィルタ](https://tanuki-bayashin.hatenablog.com/entry/2026/12/16/115723) | 倒立の制御（LQR）と、状態全体のカルマンフィルタ |
+| [04_final](04_final) | [④ PicoWと積分動作](https://tanuki-bayashin.hatenablog.com/entry/2026/12/21/072144) | 最終の機体（Pico W・無線、積分型サーボ系、電池を上へ移した機体の設計値） |
 
 ## 構成
 
